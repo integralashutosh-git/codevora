@@ -1,0 +1,5 @@
+server.port: 9030
+server.servlet.context-path: /intelligence
+spring.datasource.url: jdbc:h2:mem:intelligence
+spring.ai.openai.api-key: ${OPENAI_API_KEY:unconfigured}
+spring.kafka.listener.auto-startup: ${LOCAL_KAFKA_ENABLED:false}

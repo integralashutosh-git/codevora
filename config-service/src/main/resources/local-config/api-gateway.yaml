@@ -1,0 +1,25 @@
+server.port: 8080
+app.security.public-routes:
+  - /api/v1/account/auth/login
+  - /api/v1/account/auth/signup
+spring.cloud.gateway.server.webflux.routes:
+  - id: account-auth
+    uri: http://127.0.0.1:9050
+    predicates:
+      - Path=/api/v1/account/auth/**
+    filters:
+      - StripPrefix=2
+  - id: workspace-projects
+    uri: http://127.0.0.1:9020
+    predicates:
+      - Path=/api/projects,/api/projects/**
+    filters:
+      - StripPrefix=1
+      - PrefixPath=/workspace
+  - id: intelligence-chat
+    uri: http://127.0.0.1:9030
+    predicates:
+      - Path=/api/chat/**
+    filters:
+      - StripPrefix=1
+      - PrefixPath=/intelligence

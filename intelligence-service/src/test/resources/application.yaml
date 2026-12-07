@@ -1,0 +1,6 @@
+spring.application.name: intelligence-service
+spring.cloud.config.enabled: false
+eureka.client.enabled: false
+jwt.secret-key: context-test-key-with-at-least-32-bytes
+spring.kafka.listener.auto-startup: false
+spring.ai.openai.api-key: test-key

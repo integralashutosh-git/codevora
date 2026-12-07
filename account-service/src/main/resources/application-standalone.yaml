@@ -1,0 +1,18 @@
+server:
+  address: 127.0.0.1
+  port: 9050
+  servlet:
+    context-path: /account
+
+spring:
+  cloud:
+    config:
+      enabled: false
+  datasource:
+    url: jdbc:h2:mem:account
+
+eureka.client.enabled: false
+jwt.secret-key: ${JWT_SECRET:${random.uuid}}
+stripe.api.secret: ${STRIPE_API_KEY:}
+stripe.webhook.secret: ${STRIPE_WEBHOOK_SECRET:${random.uuid}}
+app.frontend.url: ${FRONTEND_URL:http://localhost:5173}

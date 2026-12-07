@@ -1,0 +1,9 @@
+server.address: 127.0.0.1
+eureka.client.enabled: false
+spring.kafka.bootstrap-servers: ${LOCAL_KAFKA_BOOTSTRAP_SERVERS:127.0.0.1:9092}
+spring.kafka.producer.value-serializer: org.springframework.kafka.support.serializer.JacksonJsonSerializer
+spring.kafka.consumer.value-deserializer: org.springframework.kafka.support.serializer.JacksonJsonDeserializer
+spring.kafka.consumer.properties.spring.json.trusted.packages: com.ashu.distributed_codevora.common_lib.event
+jwt.secret-key: ${JWT_SECRET}
+ACCOUNT_SERVICE_URI: http://127.0.0.1:9050
+WORKSPACE_SERVICE_URI: http://127.0.0.1:9020

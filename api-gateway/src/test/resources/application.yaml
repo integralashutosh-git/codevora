@@ -1,0 +1,4 @@
+spring.application.name: api-gateway
+spring.cloud.config.enabled: false
+eureka.client.enabled: false
+jwt.secret-key: context-test-key-with-at-least-32-bytes

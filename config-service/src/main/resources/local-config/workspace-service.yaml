@@ -1,0 +1,12 @@
+server.port: 9020
+server.servlet.context-path: /workspace
+spring.datasource.url: jdbc:h2:mem:workspace
+minio.url: http://127.0.0.1:9000
+minio.access-key: local-storage
+minio.secret-key: ${LOCAL_STORAGE_SECRET}
+minio.project-bucket: projects
+app.preview.namespace: codevora-previews
+app.preview.domain: previews.localhost
+app.preview.proxy-port: 80
+spring.kafka.listener.auto-startup: ${LOCAL_KAFKA_ENABLED:false}
+management.health.redis.enabled: false

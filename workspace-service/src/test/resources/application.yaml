@@ -1,0 +1,12 @@
+spring.application.name: workspace-service
+spring.cloud.config.enabled: false
+eureka.client.enabled: false
+jwt.secret-key: context-test-key-with-at-least-32-bytes
+spring.kafka.listener.auto-startup: false
+minio.url: http://localhost:9000
+minio.access-key: test-user
+minio.secret-key: test-secret
+minio.project-bucket: test-projects
+app.preview.namespace: test
+app.preview.domain: preview.test
+app.preview.proxy-port: 80

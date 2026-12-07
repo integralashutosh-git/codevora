@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: codevora-frontend
+  namespace: codevora-core
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: codevora-frontend
+  template:
+    metadata:
+      labels:
+        app: codevora-frontend
+    spec:
+      containers:
+        - name: codevora-frontend
+          image: ashu/codevora-frontend:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 250m
+              memory: 256Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: codevora-frontend
+  namespace: codevora-core
+spec:
+  type: ClusterIP
+  selector:
+    app: codevora-frontend
+  ports:
+    - port: 80
+      targetPort: 80

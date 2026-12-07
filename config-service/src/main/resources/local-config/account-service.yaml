@@ -1,0 +1,6 @@
+server.port: 9050
+server.servlet.context-path: /account
+spring.datasource.url: jdbc:h2:mem:account
+stripe.api.secret: ${STRIPE_API_KEY:}
+stripe.webhook.secret: ${STRIPE_WEBHOOK_SECRET:${random.uuid}}
+app.frontend.url: http://localhost:5173

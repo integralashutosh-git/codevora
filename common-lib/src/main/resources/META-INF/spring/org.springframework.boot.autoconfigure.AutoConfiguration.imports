@@ -1,0 +1,2 @@
+com.ashu.distributed_codevora.common_lib.security.SharedSecurityAutoConfiguration
+com.ashu.distributed_codevora.common_lib.error.SharedExceptionAutoConfiguration

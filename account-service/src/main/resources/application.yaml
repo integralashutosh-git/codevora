@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: account-service
+
+---
+spring:
+  config:
+    activate:
+      on-profile: "!standalone"
+    import: configserver:${CONFIG_SERVER_URL:http://localhost:8888}

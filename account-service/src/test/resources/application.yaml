@@ -1,0 +1,7 @@
+spring.application.name: account-service
+spring.cloud.config.enabled: false
+eureka.client.enabled: false
+jwt.secret-key: context-test-key-with-at-least-32-bytes
+stripe.api.secret: test-key
+stripe.webhook.secret: test-secret
+app.frontend.url: http://localhost:3000
